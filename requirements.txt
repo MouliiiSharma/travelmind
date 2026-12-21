@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit>=1.58
+SQLAlchemy>=2.0
+numpy
+pandas
+# The bundled .pkl models were trained with this exact scikit-learn version.
+scikit-learn==1.9.0
+joblib
+faiss-cpu
+torch
+sentence-transformers
+google-genai
+python-dotenv
+pdfplumber

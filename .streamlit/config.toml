@@ -1,0 +1,38 @@
+[server]
+headless = true
+runOnSave = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+font = "Plus Jakarta Sans:https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+headingFont = "Plus Jakarta Sans:https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+baseRadius = "large"
+buttonRadius = "large"
+showWidgetBorder = true
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+
+[theme.light]
+primaryColor = "#6d4aff"
+backgroundColor = "#f5f6fd"
+secondaryBackgroundColor = "#ebedfb"
+textColor = "#15183a"
+borderColor = "#d9dcf2"
+linkColor = "#5b3df5"
+
+[theme.light.sidebar]
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f0f1fc"
+
+[theme.dark]
+primaryColor = "#8f7dff"
+backgroundColor = "#0a0c1b"
+secondaryBackgroundColor = "#151933"
+textColor = "#eceeff"
+borderColor = "#2a2f55"
+linkColor = "#a99cff"
+
+[theme.dark.sidebar]
+backgroundColor = "#0e1126"
+secondaryBackgroundColor = "#181d3b"
