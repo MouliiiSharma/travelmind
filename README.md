@@ -22,11 +22,7 @@ streamlit run app.py
 ```
 
 ## Deploy (Streamlit Community Cloud)
-1. Push this repo to GitHub.
-2. On https://share.streamlit.io choose **New app**, pick the repo, branch `main`, main file `app.py`.
-3. In **Advanced settings → Secrets** add: `GEMINI_API_KEY = "your key"`.
-4. Deploy. A demo group is seeded automatically on first start.
-
+https://travelmind-n3cyucucazrbosf9udu4an.streamlit.app/
 > The SQLite database is ephemeral on Streamlit Cloud; data resets when the app restarts.
 
 ## Layout
